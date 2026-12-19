@@ -2,7 +2,7 @@
 
 **A quantitative trading analytics platform for Indian equities — built with Streamlit, pandas, and the Zerodha Kite Connect API.**
 
-Project Quant unifies historical backtesting, live intraday signal scanning, technical crossover tracking, and options-aware paper trading within a single, cohesive dashboard. It is engineered to feel like an internal tool at a proprietary trading desk — fast, data-dense, and grounded in real market mechanics rather than simplified, illustrative examples.
+Project Quant unifies historical backtesting, live intraday signal scanning, technical crossover tracking, and live paper trading within a single, cohesive dashboard. It is engineered to feel like an internal tool at a proprietary trading desk — fast, data-dense, and grounded in real market mechanics rather than simplified, illustrative examples.
 
 ---
 
@@ -147,7 +147,7 @@ Because `strategy.py` is the shared analytical core imported by every other page
 To still allow meaningful exploration of the codebase and its output:
 
 - **Sample historical equity data** for three stocks — **HDFC Bank, Reliance Industries, and TCS** — is bundled directly in this repository, so the data structures, formats, and the general shape of the pipeline can be inspected without a live Kite Connect subscription.
-- **Sample historical options data for 5 trading days (01–05 June 2026)** is bundled as well, covering the same three stocks, so the options-backtest data flow can be reviewed similarly.
+- **Sample historical options data for 5 trading days (01–05 June 2026)** is bundled as well, so the options-backtest data flow can be reviewed similarly.
 - The full, functional codebase — including `strategy.py` and `paper_trading_terminal.py` — is available on request, and I'm glad to walk through it directly (including a live demo) in an interview setting.
 
 ---
